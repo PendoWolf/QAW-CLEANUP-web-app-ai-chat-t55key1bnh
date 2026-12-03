@@ -5,3 +5,7 @@ build/
 .env.local
 .DS_Store
 *.tsbuildinfo
+
+# Pendo build identity: the generated runtime module and the private build manifest
+web/src/pendo-build.js
+.pendo-build/
